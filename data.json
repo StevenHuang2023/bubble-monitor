@@ -1,13 +1,12 @@
 {
- "generated": "2026-12-01T11:05:02+00:00",
+ "generated": "2026-12-02T07:17:23+00:00",
  "indicators": {
   "hk_liq": {
-   "value": 98.0,
-   "label": "总结余 98亿",
+   "value": 141.1,
+   "label": "总结余 141亿",
    "status": "watch",
-   "detail": "香港银行体系总结余 98亿港元",
+   "detail": "香港银行体系总结余 141亿港元",
    "series": [
-    117.0,
     94.5,
     103.1,
     90.2,
@@ -54,10 +53,11 @@
     135.2,
     93.0,
     126.6,
-    98.0
+    98.0,
+    141.1
    ],
    "unit": "亿HKD",
-   "asof": "2026-11-30",
+   "asof": "2026-12-01",
    "auto": true
   },
   "southbound": {
@@ -120,12 +120,11 @@
    "auto": true
   },
   "cn_margin": {
-   "value": 2.2,
-   "label": "两融 2.20万亿",
+   "value": 2.22,
+   "label": "两融 2.22万亿",
    "status": "normal",
-   "detail": "A股融资融券余额 2.20万亿，20日-5.5%；借来的钱接盘=破灭时连锁清算",
+   "detail": "A股融资融券余额 2.22万亿，20日-3.6%；借来的钱接盘=破灭时连锁清算",
    "series": [
-    2.637,
     2.639,
     2.638,
     2.653,
@@ -172,10 +171,11 @@
     2.15,
     2.135,
     2.144,
-    2.202
+    2.202,
+    2.217
    ],
    "unit": "万亿",
-   "asof": "2026-11-30",
+   "asof": "2026-12-01",
    "auto": true
   },
   "rev2d": {
@@ -233,7 +233,8 @@
   "cn_m2": "中国M2 7.1% YoY (202610)",
   "cn_pmi": "制造业PMI 49.3（收缩，202610）",
   "cn_sf": "新增社融 1.14万亿（202610）",
-  "cn_ipo": "近30日A股IPO 5家、募资约32亿（A股抽水参考）"
+  "cn_ipo": "近30日A股IPO 6家、募资约35亿（A股抽水参考）",
+  "ai_momentum": "AI龙头近3月: GOOGL -11%（仅价格动能）"
  },
  "errors": [
   "FRED SOFR/IORB: The read operation timed out",
@@ -250,7 +251,6 @@
   "FRED 巴菲特指标: The read operation timed out",
   "Yahoo NVDA: HTTP Error 429: Too Many Requests",
   "Yahoo MSFT: HTTP Error 429: Too Many Requests",
-  "Yahoo GOOGL: HTTP Error 429: Too Many Requests",
   "Yahoo AMZN: HTTP Error 429: Too Many Requests",
   "Yahoo META: HTTP Error 429: Too Many Requests",
   "Yahoo 纳指: HTTP Error 429: Too Many Requests",
