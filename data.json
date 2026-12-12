@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:02:42+00:00",
+ "generated": "2026-12-12T02:54:37+00:00",
  "indicators": {
   "hk_liq": {
    "value": 129.1,
@@ -120,12 +120,11 @@
    "auto": true
   },
   "cn_margin": {
-   "value": 2.24,
-   "label": "两融 2.24万亿",
+   "value": 1.17,
+   "label": "两融 1.17万亿",
    "status": "normal",
-   "detail": "A股融资融券余额 2.24万亿，20日-2.9%；借来的钱接盘=破灭时连锁清算",
+   "detail": "A股融资融券余额 1.17万亿，20日-48.8%；借来的钱接盘=破灭时连锁清算",
    "series": [
-    2.609,
     2.57,
     2.574,
     2.56,
@@ -172,10 +171,11 @@
     2.218,
     2.226,
     2.228,
-    2.236
+    2.236,
+    1.17
    ],
    "unit": "万亿",
-   "asof": "2026-12-10",
+   "asof": "2026-12-11",
    "auto": true
   },
   "rev2d": {
@@ -233,8 +233,7 @@
   "cn_m2": "中国M2 7.1% YoY (202610)",
   "cn_pmi": "制造业PMI 49.4（收缩，202611）",
   "cn_sf": "新增社融 1.14万亿（202610）",
-  "cn_ipo": "近30日A股IPO 7家、募资约46亿（A股抽水参考）",
-  "ai_momentum": "AI龙头近3月: NVDA -42%（仅价格动能）"
+  "cn_ipo": "近30日A股IPO 6家、募资约42亿（A股抽水参考）"
  },
  "errors": [
   "FRED SOFR/IORB: The read operation timed out",
@@ -249,6 +248,7 @@
   "FRED HY利差: The read operation timed out",
   "multpl CAPE: <urlopen error [Errno 111] Connection refused>",
   "FRED 巴菲特指标: The read operation timed out",
+  "Yahoo NVDA: HTTP Error 429: Too Many Requests",
   "Yahoo MSFT: HTTP Error 429: Too Many Requests",
   "Yahoo GOOGL: HTTP Error 429: Too Many Requests",
   "Yahoo AMZN: HTTP Error 429: Too Many Requests",
