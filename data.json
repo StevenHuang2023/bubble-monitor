@@ -1,13 +1,12 @@
 {
- "generated": "2026-12-19T01:44:14+00:00",
+ "generated": "2026-12-21T19:23:07+00:00",
  "indicators": {
   "hk_liq": {
-   "value": 91.6,
-   "label": "总结余 92亿",
+   "value": 106.3,
+   "label": "总结余 106亿",
    "status": "watch",
-   "detail": "香港银行体系总结余 92亿港元",
+   "detail": "香港银行体系总结余 106亿港元",
    "series": [
-    81.8,
     98.9,
     109.8,
     123.0,
@@ -54,19 +53,19 @@
     103.5,
     101.3,
     128.4,
-    91.6
+    91.6,
+    106.3
    ],
    "unit": "亿HKD",
-   "asof": "2026-12-18",
+   "asof": "2026-12-21",
    "auto": true
   },
   "southbound": {
-   "value": 114.4,
-   "label": "南向5日 +114亿",
+   "value": 77.2,
+   "label": "南向5日 +77亿",
    "status": "normal",
-   "detail": "南向资金近5日净流入 114亿元，20日累计 +218亿（20261218）；持续净流出=港股资金面警报",
+   "detail": "南向资金近5日净流入 77亿元，20日累计 +328亿（20261221）；持续净流出=港股资金面警报",
    "series": [
-    -4.6,
     -1.4,
     -50.8,
     -35.7,
@@ -113,17 +112,18 @@
     102.8,
     65.1,
     22.4,
-    -126.5
+    -126.5,
+    13.5
    ],
    "unit": "亿元",
-   "asof": "2026-12-18",
+   "asof": "2026-12-21",
    "auto": true
   },
   "cn_margin": {
-   "value": 1.17,
-   "label": "两融 1.17万亿",
+   "value": 2.23,
+   "label": "两融 2.23万亿",
    "status": "normal",
-   "detail": "A股融资融券余额 1.17万亿，20日-46.3%；借来的钱接盘=破灭时连锁清算",
+   "detail": "A股融资融券余额 2.23万亿，20日+2.1%；借来的钱接盘=破灭时连锁清算",
    "series": [
     2.535,
     2.503,
@@ -172,7 +172,7 @@
     2.231,
     2.23,
     2.233,
-    1.171
+    2.226
    ],
    "unit": "万亿",
    "asof": "2026-12-18",
@@ -233,8 +233,7 @@
   "cn_m2": "中国M2 7.1% YoY (202611)",
   "cn_pmi": "制造业PMI 49.4（收缩，202611）",
   "cn_sf": "新增社融 1.60万亿（202611）",
-  "cn_ipo": "近30日A股IPO 7家、募资约71亿（A股抽水参考）",
-  "vix": "VIX 17.4"
+  "cn_ipo": "近30日A股IPO 7家、募资约71亿（A股抽水参考）"
  },
  "errors": [
   "FRED SOFR/IORB: The read operation timed out",
@@ -254,6 +253,7 @@
   "Yahoo GOOGL: HTTP Error 429: Too Many Requests",
   "Yahoo AMZN: HTTP Error 429: Too Many Requests",
   "Yahoo META: HTTP Error 429: Too Many Requests",
-  "Yahoo 纳指: HTTP Error 429: Too Many Requests"
+  "Yahoo 纳指: HTTP Error 429: Too Many Requests",
+  "Yahoo VIX: HTTP Error 429: Too Many Requests"
  ]
 }
