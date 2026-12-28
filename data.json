@@ -1,13 +1,12 @@
 {
- "generated": "2026-12-26T02:43:14+00:00",
+ "generated": "2026-12-28T20:30:55+00:00",
  "indicators": {
   "hk_liq": {
-   "value": 84.6,
-   "label": "总结余 85亿",
+   "value": 117.4,
+   "label": "总结余 117亿",
    "status": "watch",
-   "detail": "香港银行体系总结余 85亿港元",
+   "detail": "香港银行体系总结余 117亿港元",
    "series": [
-    103.0,
     116.2,
     101.0,
     103.4,
@@ -54,19 +53,19 @@
     106.3,
     134.2,
     102.4,
-    84.6
+    84.6,
+    117.4
    ],
    "unit": "亿HKD",
-   "asof": "2026-12-24",
+   "asof": "2026-12-28",
    "auto": true
   },
   "southbound": {
-   "value": -139.7,
-   "label": "南向5日 -140亿",
+   "value": -17.2,
+   "label": "南向5日 -17亿",
    "status": "watch",
-   "detail": "南向资金近5日净流出 140亿元，20日累计 +389亿（20261224）；持续净流出=港股资金面警报",
+   "detail": "南向资金近5日净流出 17亿元，20日累计 +339亿（20261228）；持续净流出=港股资金面警报",
    "series": [
-    -17.2,
     -44.3,
     -92.2,
     -16.7,
@@ -113,17 +112,18 @@
     13.5,
     -14.1,
     -19.2,
-    6.6
+    6.6,
+    -4.0
    ],
    "unit": "亿元",
-   "asof": "2026-12-24",
+   "asof": "2026-12-28",
    "auto": true
   },
   "cn_margin": {
-   "value": 1.17,
-   "label": "两融 1.17万亿",
+   "value": 2.19,
+   "label": "两融 2.19万亿",
    "status": "normal",
-   "detail": "A股融资融券余额 1.17万亿，20日-45.7%；借来的钱接盘=破灭时连锁清算",
+   "detail": "A股融资融券余额 2.19万亿，20日+2.3%；借来的钱接盘=破灭时连锁清算",
    "series": [
     2.479,
     2.456,
@@ -172,7 +172,7 @@
     2.223,
     2.214,
     2.214,
-    1.165
+    2.194
    ],
    "unit": "万亿",
    "asof": "2026-12-25",
@@ -233,7 +233,8 @@
   "cn_m2": "中国M2 7.1% YoY (202611)",
   "cn_pmi": "制造业PMI 49.4（收缩，202611）",
   "cn_sf": "新增社融 1.60万亿（202611）",
-  "cn_ipo": "近30日A股IPO 7家、募资约78亿（A股抽水参考）"
+  "cn_ipo": "近30日A股IPO 6家、募资约65亿（A股抽水参考）",
+  "ai_momentum": "AI龙头近3月: MSFT -9%（仅价格动能）"
  },
  "errors": [
   "FRED SOFR/IORB: The read operation timed out",
@@ -249,7 +250,6 @@
   "multpl CAPE: <urlopen error [Errno 111] Connection refused>",
   "FRED 巴菲特指标: The read operation timed out",
   "Yahoo NVDA: HTTP Error 429: Too Many Requests",
-  "Yahoo MSFT: HTTP Error 429: Too Many Requests",
   "Yahoo GOOGL: HTTP Error 429: Too Many Requests",
   "Yahoo AMZN: HTTP Error 429: Too Many Requests",
   "Yahoo META: HTTP Error 429: Too Many Requests",
